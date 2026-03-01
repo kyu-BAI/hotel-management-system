@@ -1,0 +1,14 @@
+[
+    {
+        "Room id": "1",
+        "Room type": "studio",
+        "Price": 100.0,
+        "Is available": true
+    },
+    {
+        "Room id": "2",
+        "Room type": "bed spacer",
+        "Price": 900.0,
+        "Is available": true
+    }
+]
